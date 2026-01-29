@@ -1,0 +1,6 @@
+Breakpoints of screen sizes:
+Extra small: 0px - 575px
+Small: 576px - 767px
+Medium: 768px - 991px
+Large: 992px - 1199px
+Extra: >= 1200px 
